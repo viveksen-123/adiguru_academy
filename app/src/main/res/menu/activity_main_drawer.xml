@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_menu_inbox"
+            android:title="@string/inbox" />
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@drawable/ic_menu_profile"
+            android:title="@string/profile" />
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@drawable/ic_menu_faculty"
+            android:title="@string/faculty" />
+    </group>
+    <group
+        android:id="@+id/group2">
+
+        <item
+            android:icon="@drawable/ic_update"
+            android:id="@+id/nav_updates"
+            android:title="@string/updates"/>
+
+        <item
+            android:icon="@drawable/ic_contact"
+            android:id="@+id/nav_contactus"
+            android:title="@string/contact_us"/>
+        <item
+            android:icon="@drawable/ic_techteam"
+            android:id="@+id/nav_techteam"
+            android:title="@string/technical_team"/>
+
+    </group>
+
+    <group
+        android:id="@+id/group3">
+        <item
+            android:icon="@drawable/ic_logout"
+            android:id="@+id/nav_logout"
+            android:title="@string/logout"/>
+    </group>
+</menu>

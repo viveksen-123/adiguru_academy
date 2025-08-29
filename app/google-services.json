@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "360827381968",
+    "firebase_url": "https://adiguru-academy-default-rtdb.firebaseio.com",
+    "project_id": "adiguru-academy",
+    "storage_bucket": "adiguru-academy.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360827381968:android:b45d97afd15325566f96d5",
+        "android_client_info": {
+          "package_name": "com.example.adiguruacademy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtndbMFsuqtzIzGqKQFcANST6CGuSo9-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360827381968:android:29a0ef29f189731f6f96d5",
+        "android_client_info": {
+          "package_name": "com.example.adiguruacademy10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtndbMFsuqtzIzGqKQFcANST6CGuSo9-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

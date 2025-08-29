@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.adiguruacademy.ui.home.HomeFragment"
+        android:label="Inbox"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.adiguruacademy.ui.gallery.GalleryFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.adiguruacademy.ui.slideshow.SlideshowFragment"
+        android:label="Faculty"
+        tools:layout="@layout/fragment_slideshow" />
+    <fragment
+        android:id="@+id/nav_updates"
+        android:name="com.example.adiguruacademy.ui.update.UpdateFragment"
+        android:label="Updates"
+        tools:layout="@layout/fragment_update" />
+    <fragment
+        android:id="@+id/nav_contactus"
+        android:name="com.example.adiguruacademy.ui.contactus.ContactusFragment"
+        android:label="Contact Us"
+        tools:layout="@layout/fragment_contactus" />
+    <fragment
+        android:id="@+id/nav_techteam"
+        android:name="com.example.adiguruacademy.ui.technicalteam.TechnicalteamFragment"
+        android:label="Technical Team"
+        tools:layout="@layout/fragment_technicalteam" />
+</navigation>
